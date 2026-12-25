@@ -64,4 +64,24 @@ Before shooting or training outdoors on public land, always verify current fire 
 
 ---
 
-[← Back to Main OSMIL Index](README.md) | [View Step-by-Step Curriculum →](CURRICULUM.md) | [View Video & Documentary Library →](MEDIA.md)
+## 4. International UAS & Aviation Law Notes
+
+Drone and aviation rules vary by country — check your national authority before every flight season.
+
+| Country / Region | Authority | Key Rules |
+| :--- | :--- | :--- |
+| **United States** | [FAA](https://www.faa.gov/uas) | **Part 107** for commercial small UAS: registration, airspace authorization (LAANC), night ops rules. Recreational flyers: **EMSR/TRAUST** (via [ARFP](https://www.theacademyforrecreationalpilots.org/)). |
+| **European Union** | [EASA](https://www.easa.europa.eu/) | Open/Specific/Certified categories by weight & risk; national implementation varies by member state. |
+| **Indonesia** | [DGCA — Direktorat Jenderal Perhubungan Udara](https://dephub.go.id/) | **CASR Part 107 (PM 63/2021)** + **PM 37/2020**: register drones **250 g – 25 kg** with the DGCA; **daylight, VLOS, ≤ 400 ft AGL, ≤ 87 kts**; no operations over people (unless direct participants); no multi-drone ops without approval; no dangerous-goods carriage. Registration portal: **SIDOPI** 🔎 *(verify exact official URL)*. |
+
+**General habits everywhere:**
+- [ ] Check the drone's weight class — registration thresholds start as low as 250 g in many countries.
+- [ ] Check airspace maps and altitude limits before flying near airports or controlled zones.
+- [ ] Keep a flight log (date, site, conditions, pilot, issues) — it proves compliance and improves training.
+- [ ] Remember radio rules: your drone's control link and any telemetry radio may need an amateur (HAM) license or fall under license-exempt bands — see [ARRL](https://www.arrl.org/) (US) or your national telecom regulator.
+
+🔎 **Needed:** exact SIDOPI portal URL; your own country's CAA drone page; national radio-license authority link.
+
+---
+
+[← Back to Main OSMIL Index](README.md) | [Doctrine Hub →](DOCTRINE.md) | [Curriculum →](CURRICULUM.md) | [Video Library →](MEDIA.md)
