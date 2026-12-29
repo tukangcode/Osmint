@@ -94,12 +94,24 @@
 - [ ] **European channels** — British Army, Bundeswehr, Armée de Terre official YouTube (verify handles).
 - [ ] **Turkey** — TSK official channel; Baykar/Bayraktar TB2 ecosystem videos.
 
+## J. Warfare Guide Sources (`WARFARE.md`)
+
+- [ ] **Search & destroy + air assault clips** — `US Army search and destroy exercise video`, `air assault helicopter DVIDS clip`.
+- [ ] **Field kitchen / water purification / arsenal-depot clips** — `DVIDS field kitchen mobile kitchen army`, `TNI AD dapur umum lapangan`, `army water purification video`, `US Army supply depot operations video`, `TNI AD Alpal depot`.
+- [ ] **USA faction** — `US Army squad platoon exercise video`, `US Army logistics convoy DVIDS`.
+- [ ] **Ukraine/Russia** — `Ukraine trench fortification defense video`, `Ukraine FPV strike analysis`, `Russian battalion tactical group exercise`.
+- [ ] **Syria/Sudan** — `Syria conflict tactics analysis`, `Sudan SAF RSF conflict analysis Khartoum`.
+- [ ] **Libya** — `Libya conflict analysis urban warfare`, `Libya National Army GNA analysis`.
+- [ ] **TNI insurgency** — `TNI counterinsurgency DOM operations`, `TNI Kodam territorial structure`, `Jurnal Yudhagama counterinsurgency paper`.
+- [ ] **Unit composition references** — `squad platoon company battalion regiment division sizes army manual`.
+
 ## H. Where Each Find Goes (quick map)
 
 | Find type | Drop it into |
 | :--- | :--- |
 | Doctrine paper / manual / concept doc | matching `doctrine/<school>.md` → "Canonical Sources" |
 | Equipment operation video / link (weapon, vehicle, boat, drone, utility) | matching row in `EQUIPMENT.md` |
+| Warfare guide source (clip, analysis, manual) | matching slot in `WARFARE.md` |
 | Official YouTube channel | `MEDIA.md` → matching country section |
 | Gun/tank/UAS training film or tutorial | `MEDIA.md` + matching `curriculum/*.md` module |
 | Law / regulation (firearms, UAS, radio) | `LAWS.md` |

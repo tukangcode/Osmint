@@ -18,6 +18,7 @@ A curated, GitHub-ready index of **unclassified, public-domain military field ma
 | **[Ground Track (`curriculum/ground.md`)](curriculum/ground.md)** | Individual warrior → support weapons → armor & recon → combined arms & fortifications → sustainment |
 | **[Aviation & UAS Track (`curriculum/aviation.md`)](curriculum/aviation.md)** | Flight fundamentals → small UAS ops → FPV → mid-size platforms → UAS + ground integration → fleet |
 | **[Equipment Operation Library (`EQUIPMENT.md`)](EQUIPMENT.md)** | Fill-in catalog of videos/links on how to operate weapons, vehicles, boats, drones, and utility gear (mobile kitchen, generators, water purification…) from all nations |
+| **[Practical Warfare Guide (`WARFARE.md`)](WARFARE.md)** | Budget-first field practice: terrain (urban/rural/jungle), operations (search & destroy, aerial assault), logistics/arms/arsenal, unit levels (squad → division), faction case studies (USA, Ukraine/Russia, Syria/Sudan, Libya, TNI) |
 | **[State Gun Laws & Game Warden Reference (`LAWS.md`)](LAWS.md)** | Federal/state firearm law hubs, constitutional & state defense force references, wildlife/Fish & Game & BLM/USFS rules, **international UAS law notes** |
 | **[Video, Documentary & Declassified Film Index (`MEDIA.md`)](MEDIA.md)** | Declassified military public-service archives, official YouTube channels (incl. **international doctrine-school channels**), museum documentaries, FPV/drone education |
 | **[Source Hunt List (`SEARCH-LIST.md`)](SEARCH-LIST.md)** | Working checklist of sources still to find — delete or keep as backlog once filled |
@@ -32,6 +33,7 @@ Osmint/
 ├── doctrine/            ← one file per school (american, russo-ukrainian, middle-east, asia, indonesia)
 ├── curriculum/          ← one file per track (ground.md, aviation.md)
 ├── EQUIPMENT.md         ← equipment operation library (weapons, vehicles, boats, drones, utility — all nations)
+├── WARFARE.md           ← practical warfare guide (terrain, operations, support, levels, factions)
 ├── MEDIA.md             ← video & archive index
 ├── LAWS.md              ← gun, public-land & UAS law reference
 ├── SEARCH-LIST.md       ← working source-hunt checklist (delete when merged)
