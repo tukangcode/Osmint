@@ -1,24 +1,33 @@
-# OSMIL Video, Documentary & Declassified Archive Index
+# Media, documentaries and historical archives
+
+[OSMIL 2.0](README.md) · [Case studies](CASE_STUDIES.md) · [Source register](SOURCES.md)
 
 A curated directory of **official military public-service channels, declassified historical training films, museum lectures, and respected educational firearms/safety YouTube channels**.
 
-> **Viewer Note:** YouTube channels vary in focus (historical, sporting, mechanical, or safety education). Always cross-check techniques against official safety standards and your own state/local laws in [LAWS.md](LAWS.md).
+> **Before citing a video**, record the producer, date, original context and time stamp. Distinguish a government statement, a historical film and an independent analysis. Check rights for each item before reuse. [LAWS.md](LAWS.md) covers the United States only.
+
+## Viewing questions
+
+- **Logistics** — Does footage establish that goods reached the people who needed them? Compare [a delivery and a verified repair](LOGISTICS.md).
+- **Welfare** — Whose living conditions or testimony are missing? See [daily life](WELFARE.md#what-to-ask-about-daily-life).
+- **Command** — Does the speaker describe a policy, a decision or an observed outcome? Compare the [Aceh sources](CASE_STUDIES.md#aceh).
+- **Historical claims** — What can a visible vehicle brand establish about ownership? Read [Chad and Libya](CASE_STUDIES.md#chad-and-libya).
 
 ---
 
 ## 1. Official Military & Declassified Public-Service Film Archives
 
-These sources publish official U.S. government public-domain video, declassified Cold War/WWII training reels, and modern public-affairs footage.
+Collections mix archival and contemporary footage. Public availability and declassification do not settle copyright status. Use historical material in its original time period.
 
-- **[DVIDS — Defense Visual Information Distribution Service](https://www.dvidshub.net/)** — Official DoD portal for public-domain training videos, joint exercises, medical readiness demonstrations, and historical features.
+- **[DVIDS — Defense Visual Information Distribution Service](https://www.dvidshub.net/)** — Official U.S. military media portal. Read the [rights notice](https://api.dvidshub.net/docs/copyright) and check each item.
 - **[U.S. National Archives (NARA) — YouTube Channel](https://www.youtube.com/@USNationalArchives)** — Digitized, declassified historical military films, WWII/Korean/Cold War training reels, and civil defense archives.
-- **[Internet Archive — Prelinger Archives & FedFlix](https://archive.org/details/fedflix)** — Massive free repository of public-domain U.S. government films (including Army Pictorial Service, Civil Defense, Coast Guard, and Forestry/Safety reels).
-- **[PeriscopeFilm (YouTube)](https://www.youtube.com/@PeriscopeFilm)** — Curated archive of digitized public-domain military, aviation, naval, and civil-defense training films from the 1930s–1980s.
+- **[Internet Archive — Prelinger Archives & FedFlix](https://archive.org/details/fedflix)** — Collection of U.S. government films (including Army Pictorial Service, Civil Defense, Coast Guard, and Forestry/Safety reels).
+- **[PeriscopeFilm (YouTube)](https://www.youtube.com/@PeriscopeFilm)** — Archive of digitized military, aviation, naval, and civil-defense training films from the 1930s–1980s.
 - **[U.S. Army Official YouTube](https://www.youtube.com/@USarmy)** — Official Army public affairs, fitness (`H2F`), safety campaigns, and historical spotlights.
 - **[U.S. Marine Corps Official YouTube](https://www.youtube.com/@USMC)** — Official USMC training overviews, heritage videos, and public releases.
 - **[U.S. Coast Guard Official YouTube](https://www.youtube.com/@USCG)** — Maritime safety, search-and-rescue, survival, and emergency preparedness videos.
 
-### Classic Declassified / Public-Domain Film Topics to Search
+### Historical film topics to search
 
 Search these titles on **FedFlix (Internet Archive)**, **NARA**, or **PeriscopeFilm**:
 - *Army Pictorial Service — Map Reading & Land Navigation* (classic visual breakdowns of terrain features and azimuths)
@@ -63,8 +72,8 @@ Understanding history, logistics, and leadership prevents repeating past mistake
 - **[Deployed Medicine (Official Video Portal)](https://deployedmedicine.com/)** — Official DoD Tactical Combat Casualty Care (`TCCC`) instructional videos and skill sheets.
 - **[PrepMedic (YouTube)](https://www.youtube.com/@PrepMedic)** — Practical emergency medical education, IFAK organization, and trauma care fundamentals taught by a flight paramedic.
 - **[FEMA Official YouTube](https://www.youtube.com/@FEMA)** — Disaster preparedness, emergency kits, severe weather response, and community resilience guides.
-- **[ARRL / Ham Radio Crash Course (YouTube)](https://www.youtube.com/@HamRadioCrashCourse)** — Beginner-friendly study guides for legal FCC amateur radio licensing and emergency communications.
+- **[Ham Radio Crash Course (YouTube)](https://www.youtube.com/@HamRadioCrashCourse)** — Beginner-friendly study guides for legal FCC amateur radio licensing and emergency communications.
 
 ---
 
-[← Back to Main OSMIL Index](README.md) | [View Step-by-Step Curriculum →](CURRICULUM.md) | [View Gun & Game Warden Laws →](LAWS.md)
+[← Back to Main OSMIL Index](README.md) | [Study plan](CURRICULUM.md) | [U.S. laws and public lands](LAWS.md)
