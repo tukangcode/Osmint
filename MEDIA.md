@@ -67,4 +67,30 @@ Understanding history, logistics, and leadership prevents repeating past mistake
 
 ---
 
-[← Back to Main OSMIL Index](README.md) | [View Step-by-Step Curriculum →](CURRICULUM.md) | [View Gun & Game Warden Laws →](LAWS.md)
+## 5. International Official Military Channels (Doctrine Schools)
+
+Official channels from the five doctrine schools — see [DOCTRINE.md](DOCTRINE.md) for how each school thinks.
+
+### Verified
+- **[Israel Defense Forces (IDF)](https://www.youtube.com/@IsraelDefenseForces)** + **[idf.il/en](https://www.idf.il/en/)** — Middle East school: operations, equipment, doctrine releases.
+- **[JGSDF PR Channel (Japan)](https://www.youtube.com/@JGSDFchannel)** + **[mod.go.jp/gsdf](https://www.mod.go.jp/gsdf/)** — Asian school: Ground Self-Force exercises, equipment, PR films.
+- **[ADGPI — Indian Army](https://www.youtube.com/@ADGPIINDIANARMY)** + **[indianarmy.nic.in](https://indianarmy.nic.in/)** — Asian school: weapon systems, innovations, official coverage.
+- **[TNI AD (Indonesia)](https://www.youtube.com/@TNIAngkatanDarat)** + **[tniad.mil.id](https://tniad.mil.id/)** — Indonesian/domestic school: official Army channel, **Jurnal Yudhagama** doctrine journal, Kartika Podcast.
+- **[Ukraine MoD (English)](https://mod.gov.ua/en)** — Russo-Ukrainian school: official news, Army of Drones program releases.
+
+🔎 **Needed:** PLA English site (China Military Net), Korea MND/KDF channel, Singapore MINDEF, Turkey TSK, Gulf air forces, TNI AU channel, Forces TV.
+
+---
+
+## 6. Aviation, FPV & Drone Education
+
+Channels and resources for the [Aviation & UAS track](curriculum/aviation.md):
+
+- **[UAV Coach](https://uavcoach.com/)** — UAS operations, business, and mission education (channel + site).
+- **[Joshua Bardwell (FPV)](https://www.youtube.com/@JoshuaBardwell)** 🔎 — FPV builds, PID tuning, piloting skills; the standard for manual-flight education.
+- **[Mr. Steele (FPV)](https://www.youtube.com/@MrSteele)** 🔎 — FPV cinematography and smooth manual flying.
+- 🔎 **Needed:** Forces TV (military aviation/land ops); national CAA aviation-education channels.
+
+---
+
+[← Back to Main OSMIL Index](README.md) | [Doctrine Hub →](DOCTRINE.md) | [Curriculum →](CURRICULUM.md) | [Ground Track →](curriculum/ground.md) | [Aviation Track →](curriculum/aviation.md) | [Laws →](LAWS.md)
