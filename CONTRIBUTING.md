@@ -43,6 +43,7 @@ Osmint/
 2. Add your resource in the right place:
    - **Doctrine papers / concept docs** → matching `doctrine/<school>.md` (fill a `🔎 **Needed:**` slot if one exists).
    - **Training manuals / films for a module** → the matching module in `curriculum/ground.md` or `curriculum/aviation.md`.
+   - **Equipment operation videos / links** → `EQUIPMENT.md` (fill the matching slot: weapons, vehicles, boats, drones, utility gear).
    - **Video channels** → `MEDIA.md` (official channels go in the doctrine-school section; FPV/drone channels in the aviation section).
    - **Laws / regulations** → `LAWS.md`.
    - General reference lists → the matching section of `README.md`.

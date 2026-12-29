@@ -83,11 +83,23 @@
 - [ ] Mapping/GIS tutorials (orthophotos from drone imagery) — pick one reputable free/official source.
 - [ ] Already verified this round: **ATP 3-04.64**, TRADOC paper **No.26-1148** (*Integrating sUAS and Loitering Munitions into Company and Below*, Apr 2026), **C-sUAS Reference Guide** (2023), Military Review Jul–Aug 2025 *Unmanned Aircraft and the Revolution in Operational Warfare*.
 
+## I. Equipment Operation Links (`EQUIPMENT.md`)
+
+- [ ] **Field kitchen / mobile catering** — search `DVIDS field kitchen mobile kitchen army` (US) and `TNI AD dapur umum lapangan` (Indonesia); [American Red Cross mobile feeding](https://www.redcross.org/) already seeded.
+- [ ] **Water purification / field power / shelters / laundry** — search `army water purification video`, `field generator army clips`, `army field shower sanitation`.
+- [ ] **Boats** — US Navy RIB/patrol boat + LCAC clips (✅ channel seeded; find the actual videos); TNI AL channel/site (`TNI AL YouTube official`, `tni-al.mil.id`); Turkey/Gulf fast-boat content.
+- [ ] **Tanks by nation** — K2 (Korea MND/KDF 🔎), Leopard 2 (Bundeswehr 🔎), Challenger (British Army 🔎), T-64/T-72 retrofit (Ukraine MoD 🔎); Merkava/Arjun/Type 10 already have official channels.
+- [ ] **Indonesian platforms** — Pindad official (Anoa, Maung, Harimau): verify `pindad.com` URLs; PTDI site.
+- [ ] **Engineering** — bridging, dozer, obstacle clips: `army bridging operations video`, `dozer fighting position digging`.
+- [ ] **European channels** — British Army, Bundeswehr, Armée de Terre official YouTube (verify handles).
+- [ ] **Turkey** — TSK official channel; Baykar/Bayraktar TB2 ecosystem videos.
+
 ## H. Where Each Find Goes (quick map)
 
 | Find type | Drop it into |
 | :--- | :--- |
 | Doctrine paper / manual / concept doc | matching `doctrine/<school>.md` → "Canonical Sources" |
+| Equipment operation video / link (weapon, vehicle, boat, drone, utility) | matching row in `EQUIPMENT.md` |
 | Official YouTube channel | `MEDIA.md` → matching country section |
 | Gun/tank/UAS training film or tutorial | `MEDIA.md` + matching `curriculum/*.md` module |
 | Law / regulation (firearms, UAS, radio) | `LAWS.md` |

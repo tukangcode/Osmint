@@ -2,7 +2,7 @@
 
 > **Goal:** from flight fundamentals to a working UAS capability that supports any ground effort — recon, mapping, FPV strike simulation, and counter-drone awareness. Six modules, in order.
 
-**Prerequisite:** Common Core phases 1–4 from [CURRICULUM.md](../CURRICULUM.md). Pair with [Track G](ground.md) — drones are most valuable when they serve ground missions.
+**Prerequisite:** Common Core phases 1–4 from [CURRICULUM.md](../CURRICULUM.md). Pair with [Track G](ground.md) — drones are most valuable when they serve ground missions. Platform-specific operation videos/links by nation: see [EQUIPMENT.md](../EQUIPMENT.md).
 
 ---
 

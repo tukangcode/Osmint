@@ -2,7 +2,7 @@
 
 > **Goal:** from disciplined individual warrior to combined-arms team that can fight, move, sustain, and dig in. Six modules, in order. Each module = *why it matters → read → watch → practice → pass the checkpoint.*
 
-**Prerequisite:** Common Core phases 1–4 from [CURRICULUM.md](../CURRICULUM.md) (safety, medical, navigation, comms) — don't skip them.
+**Prerequisite:** Common Core phases 1–4 from [CURRICULUM.md](../CURRICULUM.md) (safety, medical, navigation, comms) — don't skip them. Platform-specific operation videos/links by nation: see [EQUIPMENT.md](../EQUIPMENT.md).
 
 ---
 
