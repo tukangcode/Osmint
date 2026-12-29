@@ -45,6 +45,7 @@ Osmint/
    - **Training manuals / films for a module** → the matching module in `curriculum/ground.md` or `curriculum/aviation.md`.
    - **Equipment operation videos / links** → `EQUIPMENT.md` (fill the matching slot: weapons, vehicles, boats, drones, utility gear).
    - **Warfare guide sources (clips, analyses, manuals)** → `WARFARE.md` (fill the matching slot: terrain, operations, support, levels, factions).
+   - **Budget arms lists / dealer / review links** → `ARMS.md` (fill the matching slot: faction, era, class).
    - **Video channels** → `MEDIA.md` (official channels go in the doctrine-school section; FPV/drone channels in the aviation section).
    - **Laws / regulations** → `LAWS.md`.
    - General reference lists → the matching section of `README.md`.
