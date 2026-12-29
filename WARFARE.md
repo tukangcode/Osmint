@@ -137,6 +137,8 @@ You do not need a defense budget to be dangerous. You need discipline, dirt, and
 
 **Tool & maintenance culture:** PMCS before/during/after every use (Track G5); cleaning kit per weapon; spares minimums (fires, springs, batteries, props); log every repair; fix-before-replace habit. Tool list lives in [EQUIPMENT.md](EQUIPMENT.md).
 
+> Faction-by-faction budget arms list (WWII → Cold War → Modern, civilian-purchasable, with price ranges and ammo notes): see [ARMS.md](ARMS.md).
+
 ### 4.3 Arsenal Operation & Employment
 
 **An arsenal is a system, not a shed.** Run it like this:

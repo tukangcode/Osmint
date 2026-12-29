@@ -105,6 +105,13 @@
 - [ ] **TNI insurgency** — `TNI counterinsurgency DOM operations`, `TNI Kodam territorial structure`, `Jurnal Yudhagama counterinsurgency paper`.
 - [ ] **Unit composition references** — `squad platoon company battalion regiment division sizes army manual`.
 
+## K. Budget Arms Guide Sources (`ARMS.md`)
+
+- [ ] **Surplus dealer links per class** — `M1 Garand surplus for sale`, `AKM surplus dealer`, `Mosin Nagant surplus`, `Lee-Enfield No4 for sale`, `FN FAL surplus`, `HK G3 surplus`, `Carcano M91 for sale`, `Pindad SS2 V-80 Indonesia`.
+- [ ] **Review / price-guide videos** — `Forgotten Weapons Mosin`, `Forgotten Weapons AK`, `best cheap surplus rifle 2026`, `surplus rifle price guide`.
+- [ ] **Current price-guide site** — `surplus rifle price guide 2026`.
+- [ ] **Ammo availability check** — `7.62x39 ammo price`, `.30-06 ammo price`, `7.62x54R ammo price`, `9x18 Makarov ammo`.
+
 ## H. Where Each Find Goes (quick map)
 
 | Find type | Drop it into |
@@ -112,6 +119,7 @@
 | Doctrine paper / manual / concept doc | matching `doctrine/<school>.md` → "Canonical Sources" |
 | Equipment operation video / link (weapon, vehicle, boat, drone, utility) | matching row in `EQUIPMENT.md` |
 | Warfare guide source (clip, analysis, manual) | matching slot in `WARFARE.md` |
+| Budget arms list / dealer / review link | matching slot in `ARMS.md` |
 | Official YouTube channel | `MEDIA.md` → matching country section |
 | Gun/tank/UAS training film or tutorial | `MEDIA.md` + matching `curriculum/*.md` module |
 | Law / regulation (firearms, UAS, radio) | `LAWS.md` |
