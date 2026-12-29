@@ -120,6 +120,8 @@ The curriculum ends where your own organization begins. Deliverables:
 
 Match the scale to your activity — see the mapping table in [DOCTRINE.md](DOCTRINE.md#how-to-use-the-five-schools-for-any-activity): campus safety team, search & rescue cell, milsim club, FPV/drone club, event security, youth program — the same curriculum spine works for all.
 
+> Field-practice templates for the capstone — terrain prep, operations, unit levels, arsenal setup: see [WARFARE.md](WARFARE.md).
+
 ---
 
 ## Source Slots

@@ -62,7 +62,8 @@ You don't need a tank battalion to use these. Map the schools onto whatever you'
 2. Your primary school's file       — deep read, note what resonates
 3. CURRICULUM.md                    — start the Common Core phases
 4. Track G / Track A modules        — ground and aviation practice
-5. Capstone                         — write your own doctrine + training plan
+5. WARFARE.md                       — field practice: terrain, ops, levels, factions
+6. Capstone                         — write your own doctrine + training plan
 ```
 
 ---
